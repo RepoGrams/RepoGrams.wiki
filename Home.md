@@ -4,7 +4,7 @@
 
 [Documentation] (Doc)
 
-[Notes for #??? Multiple Metrics](MultiMetrics)
+[Notes for #74 Multiple Metrics](MultiMetrics)
 
 # TODO
 * Scrolling
